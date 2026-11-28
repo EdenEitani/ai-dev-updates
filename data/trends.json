@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-11-28T05:48:35.647Z",
+  "updatedAt": "2026-11-28T14:52:43.325Z",
   "tools": {
     "anthropic": {
+      "thisWeek": 4,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "claude-code": {
+      "thisWeek": 1,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "llama": {
+      "thisWeek": 4,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "openai": {
+      "thisWeek": 3,
+      "lastWeek": 1,
+      "delta": 200
+    },
+    "huggingface": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
@@ -11,22 +31,12 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "openai": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
     "langchain": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
-    "llama": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "litellm": {
+    "v0": {
       "thisWeek": 1,
       "lastWeek": 0,
       "delta": 100
@@ -51,11 +61,6 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "huggingface": {
-      "thisWeek": 3,
-      "lastWeek": 0,
-      "delta": 100
-    },
     "instructor": {
       "thisWeek": 1,
       "lastWeek": 0,
@@ -64,12 +69,17 @@
   },
   "topics": {
     "agents": {
-      "thisWeek": 59,
-      "lastWeek": 9,
-      "delta": 556
+      "thisWeek": 57,
+      "lastWeek": 8,
+      "delta": 613
     },
-    "rag": {
-      "thisWeek": 14,
+    "evals": {
+      "thisWeek": 20,
+      "lastWeek": 2,
+      "delta": 900
+    },
+    "pricing": {
+      "thisWeek": 19,
       "lastWeek": 0,
       "delta": 100
     },
@@ -79,37 +89,32 @@
       "delta": 1550
     },
     "safety": {
-      "thisWeek": 10,
+      "thisWeek": 8,
       "lastWeek": 0,
       "delta": 100
     },
-    "vision": {
-      "thisWeek": 30,
-      "lastWeek": 1,
-      "delta": 2900
-    },
-    "evals": {
-      "thisWeek": 25,
-      "lastWeek": 2,
-      "delta": 1150
-    },
     "latency": {
-      "thisWeek": 7,
+      "thisWeek": 6,
       "lastWeek": 2,
-      "delta": 250
+      "delta": 200
+    },
+    "vision": {
+      "thisWeek": 29,
+      "lastWeek": 1,
+      "delta": 2800
+    },
+    "rag": {
+      "thisWeek": 14,
+      "lastWeek": 0,
+      "delta": 100
     },
     "fine-tuning": {
-      "thisWeek": 9,
+      "thisWeek": 6,
       "lastWeek": 0,
       "delta": 100
     },
     "voice": {
-      "thisWeek": 12,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "pricing": {
-      "thisWeek": 21,
+      "thisWeek": 9,
       "lastWeek": 0,
       "delta": 100
     }
