@@ -1,12 +1,7 @@
 {
-  "updatedAt": "2026-11-29T19:47:43.387Z",
+  "updatedAt": "2026-11-30T01:44:53.977Z",
   "tools": {
-    "openai": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "huggingface": {
+    "vercel-ai-sdk": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
@@ -16,17 +11,12 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "claude-code": {
-      "thisWeek": 1,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "vercel-ai-sdk": {
+    "openai": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
-    "v0": {
+    "instructor": {
       "thisWeek": 1,
       "lastWeek": 0,
       "delta": 100
@@ -56,6 +46,11 @@
       "lastWeek": 0,
       "delta": 100
     },
+    "huggingface": {
+      "thisWeek": 2,
+      "lastWeek": 0,
+      "delta": 100
+    },
     "llama": {
       "thisWeek": 3,
       "lastWeek": 0,
@@ -64,32 +59,42 @@
   },
   "topics": {
     "agents": {
-      "thisWeek": 65,
+      "thisWeek": 55,
       "lastWeek": 7,
-      "delta": 829
+      "delta": 686
     },
     "infra": {
-      "thisWeek": 39,
+      "thisWeek": 36,
       "lastWeek": 1,
-      "delta": 3800
-    },
-    "evals": {
-      "thisWeek": 22,
-      "lastWeek": 1,
-      "delta": 2100
+      "delta": 3500
     },
     "vision": {
       "thisWeek": 27,
       "lastWeek": 1,
       "delta": 2600
     },
-    "pricing": {
-      "thisWeek": 20,
+    "fine-tuning": {
+      "thisWeek": 6,
       "lastWeek": 0,
       "delta": 100
     },
+    "evals": {
+      "thisWeek": 25,
+      "lastWeek": 1,
+      "delta": 2400
+    },
     "rag": {
       "thisWeek": 12,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "voice": {
+      "thisWeek": 10,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "pricing": {
+      "thisWeek": 19,
       "lastWeek": 0,
       "delta": 100
     },
@@ -100,16 +105,6 @@
     },
     "safety": {
       "thisWeek": 8,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "voice": {
-      "thisWeek": 7,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "fine-tuning": {
-      "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     }
