@@ -1,12 +1,7 @@
 {
-  "updatedAt": "2026-12-05T00:27:17.409Z",
+  "updatedAt": "2026-12-05T08:41:05.036Z",
   "tools": {
     "anthropic": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "huggingface": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
@@ -21,18 +16,13 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "cursor": {
-      "thisWeek": 2,
-      "lastWeek": 0,
-      "delta": 100
-    },
     "langchain": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
-    "llama": {
-      "thisWeek": 2,
+    "huggingface": {
+      "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
@@ -50,53 +40,58 @@
       "thisWeek": 1,
       "lastWeek": 0,
       "delta": 100
+    },
+    "cursor": {
+      "thisWeek": 1,
+      "lastWeek": 0,
+      "delta": 100
     }
   },
   "topics": {
     "agents": {
-      "thisWeek": 52,
-      "lastWeek": 9,
-      "delta": 478
+      "thisWeek": 49,
+      "lastWeek": 12,
+      "delta": 308
     },
-    "rag": {
-      "thisWeek": 13,
-      "lastWeek": 1,
-      "delta": 1200
+    "fine-tuning": {
+      "thisWeek": 7,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "infra": {
+      "thisWeek": 30,
+      "lastWeek": 6,
+      "delta": 400
+    },
+    "pricing": {
+      "thisWeek": 19,
+      "lastWeek": 0,
+      "delta": 100
     },
     "vision": {
       "thisWeek": 34,
-      "lastWeek": 2,
-      "delta": 1600
+      "lastWeek": 3,
+      "delta": 1033
     },
     "evals": {
-      "thisWeek": 30,
+      "thisWeek": 32,
       "lastWeek": 1,
-      "delta": 2900
-    },
-    "fine-tuning": {
-      "thisWeek": 5,
-      "lastWeek": 0,
-      "delta": 100
+      "delta": 3100
     },
     "safety": {
-      "thisWeek": 12,
-      "lastWeek": 1,
-      "delta": 1100
-    },
-    "infra": {
-      "thisWeek": 33,
+      "thisWeek": 10,
       "lastWeek": 3,
-      "delta": 1000
-    },
-    "pricing": {
-      "thisWeek": 17,
-      "lastWeek": 0,
-      "delta": 100
+      "delta": 233
     },
     "latency": {
       "thisWeek": 13,
       "lastWeek": 0,
       "delta": 100
+    },
+    "rag": {
+      "thisWeek": 12,
+      "lastWeek": 2,
+      "delta": 500
     },
     "embeddings": {
       "thisWeek": 1,
