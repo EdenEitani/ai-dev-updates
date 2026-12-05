@@ -1,7 +1,12 @@
 {
-  "updatedAt": "2026-12-05T08:41:05.036Z",
+  "updatedAt": "2026-12-05T17:39:49.563Z",
   "tools": {
     "anthropic": {
+      "thisWeek": 4,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "huggingface": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
@@ -21,22 +26,7 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "huggingface": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
     "devin": {
-      "thisWeek": 1,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "supabase": {
-      "thisWeek": 1,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "lovable": {
       "thisWeek": 1,
       "lastWeek": 0,
       "delta": 100
@@ -49,49 +39,49 @@
   },
   "topics": {
     "agents": {
-      "thisWeek": 49,
+      "thisWeek": 44,
       "lastWeek": 12,
-      "delta": 308
+      "delta": 267
     },
     "fine-tuning": {
-      "thisWeek": 7,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "infra": {
-      "thisWeek": 30,
-      "lastWeek": 6,
-      "delta": 400
-    },
-    "pricing": {
-      "thisWeek": 19,
+      "thisWeek": 6,
       "lastWeek": 0,
       "delta": 100
     },
     "vision": {
-      "thisWeek": 34,
+      "thisWeek": 30,
       "lastWeek": 3,
-      "delta": 1033
+      "delta": 900
+    },
+    "infra": {
+      "thisWeek": 34,
+      "lastWeek": 6,
+      "delta": 467
+    },
+    "latency": {
+      "thisWeek": 16,
+      "lastWeek": 0,
+      "delta": 100
     },
     "evals": {
-      "thisWeek": 32,
+      "thisWeek": 30,
       "lastWeek": 1,
-      "delta": 3100
+      "delta": 2900
+    },
+    "rag": {
+      "thisWeek": 12,
+      "lastWeek": 2,
+      "delta": 500
     },
     "safety": {
       "thisWeek": 10,
       "lastWeek": 3,
       "delta": 233
     },
-    "latency": {
-      "thisWeek": 13,
+    "pricing": {
+      "thisWeek": 18,
       "lastWeek": 0,
       "delta": 100
-    },
-    "rag": {
-      "thisWeek": 12,
-      "lastWeek": 2,
-      "delta": 500
     },
     "embeddings": {
       "thisWeek": 1,
@@ -99,7 +89,7 @@
       "delta": 100
     },
     "voice": {
-      "thisWeek": 10,
+      "thisWeek": 9,
       "lastWeek": 0,
       "delta": 100
     }
