@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:44:39.034Z",
+  "updatedAt": "2026-12-11T11:18:35.848Z",
   "tools": {
     "openai": {
       "thisWeek": 4,
@@ -12,12 +12,12 @@
       "delta": 100
     },
     "huggingface": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "langchain": {
       "thisWeek": 3,
+      "lastWeek": 1,
+      "delta": 200
+    },
+    "vercel-ai-sdk": {
+      "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
@@ -27,12 +27,17 @@
       "delta": 100
     },
     "claude-code": {
-      "thisWeek": 1,
+      "thisWeek": 2,
       "lastWeek": 0,
       "delta": 100
     },
-    "vercel-ai-sdk": {
-      "thisWeek": 4,
+    "langchain": {
+      "thisWeek": 3,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "lovable": {
+      "thisWeek": 1,
       "lastWeek": 0,
       "delta": 100
     },
@@ -43,33 +48,38 @@
     }
   },
   "topics": {
+    "fine-tuning": {
+      "thisWeek": 9,
+      "lastWeek": 1,
+      "delta": 800
+    },
     "agents": {
-      "thisWeek": 66,
-      "lastWeek": 11,
-      "delta": 500
+      "thisWeek": 65,
+      "lastWeek": 8,
+      "delta": 713
     },
     "vision": {
-      "thisWeek": 36,
-      "lastWeek": 3,
-      "delta": 1100
+      "thisWeek": 34,
+      "lastWeek": 4,
+      "delta": 750
     },
-    "fine-tuning": {
-      "thisWeek": 8,
+    "rag": {
+      "thisWeek": 15,
       "lastWeek": 1,
-      "delta": 700
+      "delta": 1400
     },
-    "evals": {
-      "thisWeek": 36,
-      "lastWeek": 1,
-      "delta": 3500
+    "infra": {
+      "thisWeek": 29,
+      "lastWeek": 5,
+      "delta": 480
     },
-    "voice": {
-      "thisWeek": 7,
+    "latency": {
+      "thisWeek": 13,
       "lastWeek": 0,
       "delta": 100
     },
-    "latency": {
-      "thisWeek": 17,
+    "evals": {
+      "thisWeek": 38,
       "lastWeek": 0,
       "delta": 100
     },
@@ -79,19 +89,14 @@
       "delta": 100
     },
     "safety": {
-      "thisWeek": 9,
+      "thisWeek": 8,
       "lastWeek": 0,
       "delta": 100
     },
-    "infra": {
-      "thisWeek": 27,
-      "lastWeek": 5,
-      "delta": 440
-    },
-    "rag": {
-      "thisWeek": 10,
-      "lastWeek": 1,
-      "delta": 900
+    "voice": {
+      "thisWeek": 11,
+      "lastWeek": 0,
+      "delta": 100
     },
     "embeddings": {
       "thisWeek": 1,
