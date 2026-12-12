@@ -1,11 +1,6 @@
 {
-  "updatedAt": "2026-12-12T04:55:58.994Z",
+  "updatedAt": "2026-12-12T20:19:51.963Z",
   "tools": {
-    "vercel-ai-sdk": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
     "openai": {
       "thisWeek": 4,
       "lastWeek": 0,
@@ -17,11 +12,11 @@
       "delta": 100
     },
     "huggingface": {
-      "thisWeek": 3,
-      "lastWeek": 1,
-      "delta": 200
+      "thisWeek": 4,
+      "lastWeek": 0,
+      "delta": 100
     },
-    "langchain": {
+    "vercel-ai-sdk": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
@@ -33,6 +28,16 @@
     },
     "claude-code": {
       "thisWeek": 1,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "litellm": {
+      "thisWeek": 1,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "langchain": {
+      "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
@@ -48,40 +53,40 @@
     }
   },
   "topics": {
-    "agents": {
-      "thisWeek": 61,
-      "lastWeek": 6,
-      "delta": 917
-    },
     "fine-tuning": {
-      "thisWeek": 7,
+      "thisWeek": 8,
       "lastWeek": 1,
-      "delta": 600
+      "delta": 700
+    },
+    "agents": {
+      "thisWeek": 65,
+      "lastWeek": 6,
+      "delta": 983
     },
     "vision": {
-      "thisWeek": 31,
-      "lastWeek": 4,
-      "delta": 675
+      "thisWeek": 35,
+      "lastWeek": 2,
+      "delta": 1650
     },
     "evals": {
-      "thisWeek": 36,
-      "lastWeek": 0,
-      "delta": 100
+      "thisWeek": 39,
+      "lastWeek": 1,
+      "delta": 3800
+    },
+    "infra": {
+      "thisWeek": 37,
+      "lastWeek": 2,
+      "delta": 1750
     },
     "voice": {
-      "thisWeek": 12,
+      "thisWeek": 11,
       "lastWeek": 0,
       "delta": 100
     },
     "pricing": {
-      "thisWeek": 13,
+      "thisWeek": 14,
       "lastWeek": 0,
       "delta": 100
-    },
-    "infra": {
-      "thisWeek": 32,
-      "lastWeek": 3,
-      "delta": 967
     },
     "rag": {
       "thisWeek": 11,
@@ -89,7 +94,7 @@
       "delta": 100
     },
     "safety": {
-      "thisWeek": 9,
+      "thisWeek": 8,
       "lastWeek": 0,
       "delta": 100
     },
