@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-16T23:41:37.391Z",
+  "updatedAt": "2026-12-17T04:10:52.827Z",
   "tools": {
+    "openai": {
+      "thisWeek": 4,
+      "lastWeek": 0,
+      "delta": 100
+    },
     "vercel-ai-sdk": {
       "thisWeek": 4,
       "lastWeek": 0,
@@ -11,18 +16,23 @@
       "lastWeek": 0,
       "delta": 100
     },
+    "v0": {
+      "thisWeek": 1,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "copilot": {
+      "thisWeek": 2,
+      "lastWeek": 0,
+      "delta": 100
+    },
     "anthropic": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
     "langchain": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "openai": {
-      "thisWeek": 4,
+      "thisWeek": 3,
       "lastWeek": 0,
       "delta": 100
     },
@@ -30,36 +40,36 @@
       "thisWeek": 2,
       "lastWeek": 0,
       "delta": 100
-    },
-    "copilot": {
-      "thisWeek": 1,
-      "lastWeek": 0,
-      "delta": 100
     }
   },
   "topics": {
     "agents": {
-      "thisWeek": 54,
-      "lastWeek": 8,
-      "delta": 575
+      "thisWeek": 62,
+      "lastWeek": 7,
+      "delta": 786
     },
     "vision": {
-      "thisWeek": 23,
+      "thisWeek": 24,
       "lastWeek": 1,
-      "delta": 2200
+      "delta": 2300
     },
-    "rag": {
-      "thisWeek": 15,
-      "lastWeek": 0,
-      "delta": 100
+    "evals": {
+      "thisWeek": 30,
+      "lastWeek": 1,
+      "delta": 2900
+    },
+    "infra": {
+      "thisWeek": 34,
+      "lastWeek": 3,
+      "delta": 1033
     },
     "fine-tuning": {
-      "thisWeek": 5,
+      "thisWeek": 7,
       "lastWeek": 1,
-      "delta": 400
+      "delta": 600
     },
-    "safety": {
-      "thisWeek": 10,
+    "rag": {
+      "thisWeek": 13,
       "lastWeek": 0,
       "delta": 100
     },
@@ -68,20 +78,15 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "latency": {
-      "thisWeek": 15,
+    "safety": {
+      "thisWeek": 9,
       "lastWeek": 0,
       "delta": 100
     },
-    "infra": {
-      "thisWeek": 34,
-      "lastWeek": 2,
-      "delta": 1600
-    },
-    "evals": {
-      "thisWeek": 28,
-      "lastWeek": 2,
-      "delta": 1300
+    "latency": {
+      "thisWeek": 14,
+      "lastWeek": 0,
+      "delta": 100
     },
     "voice": {
       "thisWeek": 7,
