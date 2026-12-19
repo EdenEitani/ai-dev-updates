@@ -1,13 +1,23 @@
 {
-  "updatedAt": "2026-12-19T19:27:53.897Z",
+  "updatedAt": "2026-12-19T22:41:44.167Z",
   "tools": {
+    "openai": {
+      "thisWeek": 4,
+      "lastWeek": 0,
+      "delta": 100
+    },
     "anthropic": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
-    "openai": {
-      "thisWeek": 4,
+    "cursor": {
+      "thisWeek": 1,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "claude-code": {
+      "thisWeek": 1,
       "lastWeek": 0,
       "delta": 100
     },
@@ -16,12 +26,12 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "huggingface": {
-      "thisWeek": 3,
+    "llama": {
+      "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
-    "llama": {
+    "huggingface": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
@@ -44,27 +54,27 @@
   },
   "topics": {
     "agents": {
-      "thisWeek": 82,
+      "thisWeek": 81,
       "lastWeek": 3,
-      "delta": 2633
+      "delta": 2600
     },
     "pricing": {
-      "thisWeek": 22,
+      "thisWeek": 26,
       "lastWeek": 0,
       "delta": 100
     },
     "vision": {
-      "thisWeek": 26,
+      "thisWeek": 31,
       "lastWeek": 2,
-      "delta": 1200
+      "delta": 1450
     },
-    "safety": {
-      "thisWeek": 8,
+    "latency": {
+      "thisWeek": 15,
       "lastWeek": 0,
       "delta": 100
     },
-    "latency": {
-      "thisWeek": 13,
+    "voice": {
+      "thisWeek": 5,
       "lastWeek": 0,
       "delta": 100
     },
@@ -74,27 +84,27 @@
       "delta": 100
     },
     "evals": {
-      "thisWeek": 35,
+      "thisWeek": 36,
       "lastWeek": 1,
-      "delta": 3400
+      "delta": 3500
     },
-    "voice": {
-      "thisWeek": 5,
+    "fine-tuning": {
+      "thisWeek": 7,
+      "lastWeek": 1,
+      "delta": 600
+    },
+    "embeddings": {
+      "thisWeek": 2,
       "lastWeek": 0,
       "delta": 100
     },
     "rag": {
-      "thisWeek": 14,
+      "thisWeek": 13,
       "lastWeek": 0,
       "delta": 100
     },
-    "fine-tuning": {
-      "thisWeek": 5,
-      "lastWeek": 1,
-      "delta": 400
-    },
-    "embeddings": {
-      "thisWeek": 1,
+    "safety": {
+      "thisWeek": 6,
       "lastWeek": 0,
       "delta": 100
     }
