@@ -1,27 +1,32 @@
 {
-  "updatedAt": "2026-12-28T20:31:02.237Z",
+  "updatedAt": "2026-12-29T03:23:01.178Z",
   "tools": {
     "anthropic": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
-    "cursor": {
-      "thisWeek": 1,
+    "vercel-ai-sdk": {
+      "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
     },
-    "windsurf": {
-      "thisWeek": 1,
+    "claude-code": {
+      "thisWeek": 3,
       "lastWeek": 0,
       "delta": 100
     },
     "langchain": {
-      "thisWeek": 2,
+      "thisWeek": 3,
       "lastWeek": 0,
       "delta": 100
     },
     "openai": {
+      "thisWeek": 2,
+      "lastWeek": 2,
+      "delta": 0
+    },
+    "huggingface": {
       "thisWeek": 4,
       "lastWeek": 0,
       "delta": 100
@@ -31,72 +36,42 @@
       "lastWeek": 0,
       "delta": 100
     },
-    "vercel-ai-sdk": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "huggingface": {
-      "thisWeek": 4,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "copilot": {
-      "thisWeek": 1,
-      "lastWeek": 0,
-      "delta": 100
-    },
     "llama": {
-      "thisWeek": 2,
+      "thisWeek": 1,
       "lastWeek": 1,
-      "delta": 100
+      "delta": 0
     }
   },
   "topics": {
     "agents": {
-      "thisWeek": 58,
-      "lastWeek": 11,
-      "delta": 427
-    },
-    "pricing": {
-      "thisWeek": 25,
-      "lastWeek": 1,
-      "delta": 2400
-    },
-    "rag": {
-      "thisWeek": 14,
-      "lastWeek": 0,
-      "delta": 100
+      "thisWeek": 61,
+      "lastWeek": 12,
+      "delta": 408
     },
     "infra": {
-      "thisWeek": 31,
+      "thisWeek": 32,
       "lastWeek": 1,
-      "delta": 3000
+      "delta": 3100
     },
-    "evals": {
-      "thisWeek": 34,
+    "pricing": {
+      "thisWeek": 22,
       "lastWeek": 1,
-      "delta": 3300
-    },
-    "embeddings": {
-      "thisWeek": 3,
-      "lastWeek": 0,
-      "delta": 100
-    },
-    "latency": {
-      "thisWeek": 14,
-      "lastWeek": 1,
-      "delta": 1300
-    },
-    "fine-tuning": {
-      "thisWeek": 9,
-      "lastWeek": 0,
-      "delta": 100
+      "delta": 2100
     },
     "vision": {
-      "thisWeek": 22,
-      "lastWeek": 7,
-      "delta": 214
+      "thisWeek": 20,
+      "lastWeek": 8,
+      "delta": 150
+    },
+    "evals": {
+      "thisWeek": 33,
+      "lastWeek": 1,
+      "delta": 3200
+    },
+    "rag": {
+      "thisWeek": 12,
+      "lastWeek": 0,
+      "delta": 100
     },
     "voice": {
       "thisWeek": 9,
@@ -104,7 +79,22 @@
       "delta": 100
     },
     "safety": {
-      "thisWeek": 10,
+      "thisWeek": 8,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "latency": {
+      "thisWeek": 12,
+      "lastWeek": 1,
+      "delta": 1100
+    },
+    "fine-tuning": {
+      "thisWeek": 8,
+      "lastWeek": 0,
+      "delta": 100
+    },
+    "embeddings": {
+      "thisWeek": 2,
       "lastWeek": 0,
       "delta": 100
     }
